@@ -1,3 +1,5 @@
+//Author: Christian Gabriel Ibaoc
+//Written on May 11-12,2026
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
