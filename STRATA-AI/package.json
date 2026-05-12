@@ -11,12 +11,18 @@
     "start": "node backend/server.js"
   },
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^9.0.1",
+    "@mui/x-charts": "^9.1.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "mui": "^0.0.1",
     "openai": "^6.37.0",
     "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "react-dom": "^19.2.6",
+    "react-vite-charts": "^2.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
